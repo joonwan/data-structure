@@ -5,7 +5,7 @@ typedef struct tree_node
 {
 	char				data;					// data
 	struct tree_node*	first_child;			// 첫번째 자식
-	struct tree_node*	next_sibling;			// 첫번째 자식의 형제 node
+	struct tree_node*	next_sibling;			// 형제 노드 포인터
 } tree_node;
 
 tree_node*	create_node(char data)
